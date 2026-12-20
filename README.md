@@ -7,6 +7,7 @@
 - Metasploitable 2 em rede host-only
 - ![Kali com rede host-only ativa](ambiente-kali.png)
 ## Enumeração
+![Enumeração com Nmap](enumeracao-nmap.png)
 ## Ataque de força bruta (FTP)
 ## Resultados
 ## Medidas de mitigação
