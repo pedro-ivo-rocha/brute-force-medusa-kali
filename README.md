@@ -10,5 +10,6 @@
 - ![Enumeração com Nmap](enumeracao-nmap.jpg)
 ## Ataque de força bruta (FTP)
 ## Resultados
+- ![Resultado do Medusa e acesso FTP](resultado-medusa.jpg)
 ## Medidas de mitigação
 ## Conclusão
