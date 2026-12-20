@@ -1,11 +1,7 @@
-text
+123456
+password
 admin
-login
-dashboard
-api
-backup
-config
-robots.txt
-index.php
-.git
-.env
+letmein
+msfadmin
+qwerty
+123mudar
