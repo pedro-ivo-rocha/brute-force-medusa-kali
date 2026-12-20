@@ -2,6 +2,7 @@
 # Brute Force com Medusa e Kali Linux
 
 ## Objetivo
+Demonstrar, em ambiente de laboratório controlado, como falhas de autenticação e serviços expostos facilitam ataques de força bruta.
 ## Ambiente de laboratório
 - Kali Linux no VirtualBox
 - Metasploitable 2 em rede host-only
