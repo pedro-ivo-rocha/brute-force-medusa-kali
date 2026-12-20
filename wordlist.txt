@@ -1,0 +1,11 @@
+text
+admin
+login
+dashboard
+api
+backup
+config
+robots.txt
+index.php
+.git
+.env
