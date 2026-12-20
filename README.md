@@ -18,3 +18,4 @@ O ataque localizou a credencial msfadmin:msfadmin e confirmou o acesso FTP auten
 ## Medidas de mitigação
 Adotar senhas fortes, trocar credenciais padrão, aplicar bloqueio ou limite de tentativas, exigir MFA e substituir o FTP por SFTP.
 ## Conclusão
+Aprendi na prática a conectar reconhecimento de superfície à exploração controlada e a priorizar controles defensivos na camada de acesso.
